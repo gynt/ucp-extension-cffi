@@ -1,8 +1,15 @@
 name: cffi
-version: 1.0.0
+version: 1.0.1
 author: gynt
 type: module
 dependencies:
   framework: ">= 3.0.7"
 meta:
   version: 1.0.0
+tags:
+- tools
+capabilities:
+  files: false
+  code: true
+  configuration: false
+  options: true
