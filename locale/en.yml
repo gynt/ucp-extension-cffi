@@ -1,0 +1,11 @@
+ui.log-garbage-collector-actions-from-cffi: Log Garbage Collector actions from cffi
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: Turning it on means garbage collector events affecting cffi objects are placed in the verbose log, which may produce
+  lag spikes
+ui.stability: Stability
+ui.debugging: Debugging
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Add exception handlers to Garbage Collector actions
+  from cffi
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Turning it on means garbage collector events that throw errors are caught and logged instead of crashing the application
+tags.tools: Tools

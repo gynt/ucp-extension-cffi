@@ -1,0 +1,9 @@
+ui.log-garbage-collector-actions-from-cffi: 记录 cffi 垃圾回收操作
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: 将涉及 cffi 对象的垃圾回收事件写入详细日志。这可能造成短暂卡顿。
+ui.stability: 稳定性
+ui.debugging: 调试
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: 为 cffi 垃圾回收操作添加异常处理
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: 捕获并记录垃圾回收时发生的错误，避免应用因此崩溃。
+tags.tools: 工具

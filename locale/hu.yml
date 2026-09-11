@@ -1,0 +1,9 @@
+ui.log-garbage-collector-actions-from-cffi: A cffi szemétgyűjtő műveleteinek naplózása
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: A cffi objektumait érintő szemétgyűjtési események bekerülnek a részletes naplóba. Ez rövid megakadásokat okozhat.
+ui.stability: Stabilitás
+ui.debugging: Hibakeresés
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Kivételkezelők hozzáadása a cffi szemétgyűjtőjéhez
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Elfogja és naplózza a szemétgyűjtés hibáit az alkalmazás összeomlása helyett.
+tags.tools: Eszközök
