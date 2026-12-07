@@ -1,0 +1,9 @@
+ui.log-garbage-collector-actions-from-cffi: ثبت عملیات جمع‌آوری حافظهٔ cffi
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: رویدادهای جمع‌آوری حافظهٔ مربوط به اشیای cffi را در گزارش تفصیلی ثبت می‌کند. ممکن است مکث‌های کوتاه ایجاد کند.
+ui.stability: پایداری
+ui.debugging: اشکال‌زدایی
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: افزودن مدیریت استثنا به جمع‌آوری حافظهٔ cffi
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: خطاهای جمع‌آوری حافظه را می‌گیرد و ثبت می‌کند تا به‌جای آن، برنامه از کار نیفتد.
+tags.tools: ابزارها

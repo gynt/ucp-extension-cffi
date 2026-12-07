@@ -1,0 +1,9 @@
+ui.log-garbage-collector-actions-from-cffi: cffi çöp toplayıcısının işlemlerini günlüğe yaz
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: cffi nesnelerini etkileyen çöp toplama olaylarını ayrıntılı günlüğe yazar. Kısa takılmalara neden olabilir.
+ui.stability: Kararlılık
+ui.debugging: Hata ayıklama
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: cffi çöp toplayıcısına istisna işleyicileri ekle
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Çöp toplama hatalarını uygulamayı çökertmek yerine yakalar ve günlüğe yazar.
+tags.tools: Araçlar

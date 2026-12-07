@@ -1,0 +1,11 @@
+ui.log-garbage-collector-actions-from-cffi: Journaliser les actions du ramasse-miettes de cffi
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: Ajoute au journal détaillé les événements du ramasse-miettes concernant les objets cffi. Cela peut provoquer de
+  brèves saccades.
+ui.stability: Stabilité
+ui.debugging: Débogage
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Ajouter des gestionnaires d’exceptions au ramasse-miettes
+  de cffi
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Intercepte et journalise les erreurs du ramasse-miettes au lieu de laisser l’application planter.
+tags.tools: Outils

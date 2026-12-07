@@ -1,0 +1,10 @@
+ui.log-garbage-collector-actions-from-cffi: Registrar acciones del recolector de basura de cffi
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: Añade al registro detallado los eventos de recolección que afectan a objetos cffi. Puede causar tirones breves.
+ui.stability: Estabilidad
+ui.debugging: Depuración
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Añadir controladores de excepciones al recolector
+  de cffi
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Captura y registra los errores de recolección en lugar de permitir que la aplicación se cierre inesperadamente.
+tags.tools: Herramientas

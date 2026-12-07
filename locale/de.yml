@@ -1,0 +1,11 @@
+ui.log-garbage-collector-actions-from-cffi: Speicherbereinigung von cffi protokollieren
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: Schreibt Ereignisse der Speicherbereinigung für cffi-Objekte ins ausführliche Protokoll. Dies kann kurze Verzögerungen
+  verursachen.
+ui.stability: Stabilität
+ui.debugging: Fehlersuche
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Fehlerbehandlung für die Speicherbereinigung von
+  cffi ergänzen
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Fängt Fehler bei der Speicherbereinigung ab und protokolliert sie, statt die Anwendung abstürzen zu lassen.
+tags.tools: Werkzeuge

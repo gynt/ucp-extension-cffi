@@ -1,0 +1,10 @@
+ui.log-garbage-collector-actions-from-cffi: Записывать действия сборщика мусора cffi
+? ui.turning-it-on-means-garbage-collector-events-affecting-cffi-objects-are-placed-in-the-verbose-log-which-may-produce-lag-spikes
+: События сборки мусора для объектов cffi попадают в подробный журнал. Это может вызывать кратковременные задержки.
+ui.stability: Стабильность
+ui.debugging: Отладка
+ui.add-exception-handlers-to-garbage-collector-actions-from-cffi: Добавить обработчики исключений в сборщик мусора
+  cffi
+? ui.turning-it-on-means-garbage-collector-events-that-throw-errors-are-caught-and-logged-instead-of-crashing-the-application
+: Перехватывает и записывает ошибки сборщика мусора вместо аварийного завершения приложения.
+tags.tools: Инструменты
